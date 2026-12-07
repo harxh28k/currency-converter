@@ -1,0 +1,12 @@
+{
+  "name": "currency-converter-trends",
+  "version": "1.0.0",
+  "description": "Currency converter with 7-day historical trend visualization, using the Frankfurter API. Includes a Jest unit test suite and GitHub Actions CI.",
+  "main": "app.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
